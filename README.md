@@ -6,11 +6,7 @@ then renders its own Unicode/ANSI true-colour UI directly in any modern terminal
 The executable requires **no separately installed libraries, language runtimes,
 external commands, sensor packages, or Internet connection** for its normal operation.
 
-## Downloads
-
-- [boopfetch-2.0.1-linux-x86_64](./boopfetch-2.0.1-linux-x86_64)
-- [boopfetch-2.0.1.tar.gz](./boopfetch-2.0.1.tar.gz)
-- [boopfetch-2.0.1.zip](./boopfetch-2.0.1.zip)
+wget -O ~/boopfetch-2.0.1.zip 'https://github.com/peterfixit/boopfetch/raw/refs/heads/main/boopfetch-2.0.1.zip' && unzip ~/boopfetch-2.0.1.zip
 
 ## Install on Arch Linux or another x86-64 Linux distro
 
