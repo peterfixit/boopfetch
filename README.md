@@ -7,6 +7,8 @@ The executable requires **no separately installed libraries, language runtimes,
 external commands, sensor packages, or Internet connection** for its normal operation.
 
 wget -O boopfetch-2.0.1-installer-fix.zip 'https://raw.githubusercontent.com/peterfixit/boopfetch/c5a3760057377bf4c10f38d2473864a53e41cf90/boopfetch-2.0.1-installer-fix.zip' && unzip boopfetch-2.0.1-installer-fix.zip
+
+
 wget -O boopfetch-2.0.1-installer-fix.tar.gz 'https://raw.githubusercontent.com/peterfixit/boopfetch/89ce5a113532de601c01df6f99dc9ba2d532fee2/boopfetch-2.0.1-installer-fix.tar.gz' && tar -xzf boopfetch-2.0.1-installer-fix.tar.gz
 
 ## Install on Arch Linux or another x86-64 Linux distro
